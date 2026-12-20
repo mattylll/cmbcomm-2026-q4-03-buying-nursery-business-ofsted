@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/cmbcomm-2026-q4-03-buying-nursery-business-ofsted/sitemap.xml
